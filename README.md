@@ -1,6 +1,8 @@
 # Energy
 
 <!-- latest-research-navigation:start -->
+**[29 December — retained CALCE aging history](results/CALCE_RANK_MARGIN.md).** Exact retrospective margin audit on the existing six-cell EXP-3 summary: all 90 signed stage-pair differences retained; full rank-pattern common radius ~0.00002953, endpoint-increase radius ~0.08761821 in normalized share units. The original one-inversion control and preregistered stopping rules are preserved. [Exact certificate](results/CALCE_RANK_MARGIN.json). No fresh statistical test or measurement claim.
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Explore the evidence and technology outlook.
 
