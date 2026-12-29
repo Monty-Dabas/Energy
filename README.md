@@ -3,6 +3,14 @@
 <!-- latest-research-navigation:start -->
 **[29 December — retained CALCE aging history](audits/CALCE_RANK_MARGIN.md).** Exact retrospective margin audit on the existing six-cell EXP-3 summary: all 90 signed stage-pair differences retained; full rank-pattern common radius ~0.00002953, endpoint-increase radius ~0.08761821 in normalized share units. The original one-inversion control and preregistered stopping rules are preserved. [Exact certificate](audits/CALCE_RANK_MARGIN.json). No fresh statistical test or measurement claim.
 
+<!-- application-interpretation:start -->
+**One unified theory; this repository is a specialized application.** This repository specializes the Recognition Kernel Framework in energy-system and battery-response validation. For the major branches of the mathematical theory, foundational definitions, theorems and their proofs, start with [Publications](https://github.com/Parveen117/Publications/blob/main/README.md) and the [Recognition Kernel Framework](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README.md). The application is a bridge to a particular problem, not a separate foundational theory.
+
+**Mathematical interpretation.** In the framework's proposed ontology, relations and change are primary descriptions: zero acts as a cut (a distinction), and the observer's recognition map determines which distinctions are visible. A complementary residue can preserve information omitted by that map. The same endpoint trend can conceal different stage orderings. Retaining signed pairwise differences separates a robust endpoint change from the much more demanding claim that the entire intermediate history is robust.
+
+**Logical causality and evidence.** Logical causality means that an admissible recognition or proof transition depends on its required prior distinctions and evidence; this need not assume a physical clock. The [CALCE rank-margin audit](audits/CALCE_RANK_MARGIN.md) makes both questions separately replayable. Logical admission depends on the stated perturbation and recorded evidence, not on assuming an aging mechanism; no new measurement or statistical conclusion follows from this retrospective audit alone. Exact proofs and executable certificates establish the stated mathematical or computational claims; empirical validation is a separate gate.
+<!-- application-interpretation:end -->
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Explore the evidence and technology outlook.
 
