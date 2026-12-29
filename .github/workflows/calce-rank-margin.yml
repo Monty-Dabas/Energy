@@ -1,0 +1,16 @@
+name: CALCE retained rank margins
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -B scripts/replay_calce_rank_margin.py --self-test
+          python -B scripts/replay_calce_rank_margin.py > /tmp/calce-rank.json
+          diff -u results/CALCE_RANK_MARGIN.json /tmp/calce-rank.json
