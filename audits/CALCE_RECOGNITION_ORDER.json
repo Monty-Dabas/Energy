@@ -1,0 +1,736 @@
+{
+  "endpoint_radius": "2738069124434659859731/31250000000000000000000",
+  "levels": [
+    {
+      "cells": {
+        "CS2_33": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_34": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_35": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_36": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_37": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_38": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        }
+      },
+      "cover_pairs": 30,
+      "epsilon": "0",
+      "known_pairs": 90
+    },
+    {
+      "cells": {
+        "CS2_33": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_34": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_35": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_36": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_37": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_38": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        }
+      },
+      "cover_pairs": 30,
+      "epsilon": "11811941138283746269/800000000000000000000000",
+      "known_pairs": 90
+    },
+    {
+      "cells": {
+        "CS2_33": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 14,
+          "unknown_pairs": 1
+        },
+        "CS2_34": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_35": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_36": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_37": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        },
+        "CS2_38": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 15,
+          "unknown_pairs": 0
+        }
+      },
+      "cover_pairs": 30,
+      "epsilon": "11811941138283746269/400000000000000000000000",
+      "known_pairs": 89
+    },
+    {
+      "cells": {
+        "CS2_33": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 5,
+          "unknown_pairs": 10
+        },
+        "CS2_34": {
+          "cover_pairs": 0,
+          "covers": [],
+          "endpoint_positive": false,
+          "known_pairs": 0,
+          "unknown_pairs": 15
+        },
+        "CS2_35": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 5,
+          "unknown_pairs": 10
+        },
+        "CS2_36": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 5,
+          "unknown_pairs": 10
+        },
+        "CS2_37": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 5,
+          "unknown_pairs": 10
+        },
+        "CS2_38": {
+          "cover_pairs": 5,
+          "covers": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "endpoint_positive": true,
+          "known_pairs": 5,
+          "unknown_pairs": 10
+        }
+      },
+      "cover_pairs": 25,
+      "epsilon": "2738069124434659859731/31250000000000000000000",
+      "known_pairs": 25
+    },
+    {
+      "cells": {
+        "CS2_33": {
+          "cover_pairs": 0,
+          "covers": [],
+          "endpoint_positive": false,
+          "known_pairs": 0,
+          "unknown_pairs": 15
+        },
+        "CS2_34": {
+          "cover_pairs": 0,
+          "covers": [],
+          "endpoint_positive": false,
+          "known_pairs": 0,
+          "unknown_pairs": 15
+        },
+        "CS2_35": {
+          "cover_pairs": 0,
+          "covers": [],
+          "endpoint_positive": false,
+          "known_pairs": 0,
+          "unknown_pairs": 15
+        },
+        "CS2_36": {
+          "cover_pairs": 0,
+          "covers": [],
+          "endpoint_positive": false,
+          "known_pairs": 0,
+          "unknown_pairs": 15
+        },
+        "CS2_37": {
+          "cover_pairs": 0,
+          "covers": [],
+          "endpoint_positive": false,
+          "known_pairs": 0,
+          "unknown_pairs": 15
+        },
+        "CS2_38": {
+          "cover_pairs": 0,
+          "covers": [],
+          "endpoint_positive": false,
+          "known_pairs": 0,
+          "unknown_pairs": 15
+        }
+      },
+      "cover_pairs": 0,
+      "epsilon": "1/4",
+      "known_pairs": 0
+    }
+  ],
+  "rank_radius": "11811941138283746269/400000000000000000000000",
+  "schema": "calce-adaptive-order/1",
+  "source_sha256": "230a25d88d8b55ecfaf43be5c260fd40a3867537931fd7039a84c3e32bac9c55"
+}
