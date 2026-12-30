@@ -1,6 +1,8 @@
 # Energy
 
 <!-- latest-research-navigation:start -->
+**[30 December — adaptive CALCE order recognition](audits/CALCE_RECOGNITION_ORDER.md).** The six frozen cell summaries retain all 90 strict pair relations using 30 essential labeled cover comparisons at radii below the exact rank margin; exact box-boundary abstention, 192 independent finite reference cases. Comparison-count reduction, not fewer physical measurements or a new battery result. [Replay](audits/CALCE_RECOGNITION_ORDER.json).
+
 **[29 December — retained CALCE aging history](audits/CALCE_RANK_MARGIN.md).** Exact retrospective margin audit on the existing six-cell EXP-3 summary: all 90 signed stage-pair differences retained; full rank-pattern common radius ~0.00002953, endpoint-increase radius ~0.08761821 in normalized share units. The original one-inversion control and preregistered stopping rules are preserved. [Exact certificate](audits/CALCE_RANK_MARGIN.json). No fresh statistical test or measurement claim.
 
 <!-- application-interpretation:start -->

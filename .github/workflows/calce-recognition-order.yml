@@ -1,0 +1,24 @@
+name: CALCE adaptive recognition order
+on:
+  pull_request:
+    paths:
+      - 'scripts/replay_calce_recognition_order.py'
+      - 'audits/CALCE_RECOGNITION_ORDER*'
+      - 'results/E01_EXP3_CERTIFICATE.json'
+      - '.github/workflows/calce-recognition-order.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B scripts/replay_calce_recognition_order.py --self-test
+      - run: python -OB scripts/replay_calce_recognition_order.py --self-test
+      - run: |
+          python -B scripts/replay_calce_recognition_order.py > /tmp/calce-recognition.json
+          diff -u audits/CALCE_RECOGNITION_ORDER.json /tmp/calce-recognition.json
