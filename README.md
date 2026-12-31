@@ -1,5 +1,8 @@
 # Energy
 
+**31 December — [Minimum sensor repair: CALCE record reconstruction](audits/CALCE_SENSOR_REPAIR.md).** Four additional independent stage coordinates are necessary and sufficient to recover all five adjacent differences given both endpoints; six frozen cells, 512 catalogue subsets and 729 synthetic rank controls. Matched conventional rank baseline ties. No new physical sensor or joule measurement.
+
+
 **31 December — [RSE v0.2 CALCE modular reconstruction](audits/CALCE_MODULAR_GRID.md).** Six frozen cells, 36 exact nominal stage coefficients reconstructed from rank-minimal 36 grid channels (42 raw bins, direct pointwise ties), absolute squared-coefficient bounds and blind-grid refusal. No hardware joule or physical signal claim.
 
 **31 December — [Recognition Spectral Engine: CALCE stage-residual pilot](audits/CALCE_SPECTRAL.md).** Frozen six-cell summaries, exact complex error bounds, 144 dense vs 112 budgeted index-query terms (matched sparse ties); four exact additive channels per cell. Stage indices, not physical Hz; no hardware energy saving claimed.

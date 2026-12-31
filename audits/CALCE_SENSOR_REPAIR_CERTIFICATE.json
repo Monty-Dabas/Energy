@@ -1,0 +1,22 @@
+{
+  "catalogue_subsets": 512,
+  "cells": 6,
+  "chosen_catalogue_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cost_units": "4",
+  "extra_unrestricted": 4,
+  "implementation_sha256": "1a23d4ebbec62c01272b6d3cc65c7e4a3b564885d3d5cfb2b1c1ed85453c2eda",
+  "matched_baseline_cost_units": "4",
+  "negative_controls": 4,
+  "physical_joules_measured": false,
+  "physical_sensors_validated": false,
+  "present_coordinates": 2,
+  "rank_controls": 729,
+  "schema": "calce-sensor-repair/1",
+  "source_sha256": "230a25d88d8b55ecfaf43be5c260fd40a3867537931fd7039a84c3e32bac9c55",
+  "target": "all five adjacent stage differences"
+}
