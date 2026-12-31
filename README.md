@@ -1,5 +1,7 @@
 # Energy
 
+**31 December — [RSE v0.2 CALCE modular reconstruction](audits/CALCE_MODULAR_GRID.md).** Six frozen cells, 36 exact nominal stage coefficients reconstructed from rank-minimal 36 grid channels (42 raw bins, direct pointwise ties), absolute squared-coefficient bounds and blind-grid refusal. No hardware joule or physical signal claim.
+
 **31 December — [Recognition Spectral Engine: CALCE stage-residual pilot](audits/CALCE_SPECTRAL.md).** Frozen six-cell summaries, exact complex error bounds, 144 dense vs 112 budgeted index-query terms (matched sparse ties); four exact additive channels per cell. Stage indices, not physical Hz; no hardware energy saving claimed.
 
 **31 December — [Output-sensitive CALCE interval recognition](audits/CALCE_FAST_INTERVAL_ORDER.md).** Exact sorted-endpoint and suffix-minimum cover algorithm, O(n log n + K) comparison-model work for K essential edges, compared with the existing all-pairs reduction on frozen CALCE cells and 3,375 synthetic configurations. Optimized conventional interval orders use the same criterion; no measured energy saving.
