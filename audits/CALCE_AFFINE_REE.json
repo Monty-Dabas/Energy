@@ -1,0 +1,30 @@
+{
+  "heterogeneous_vertex_reference_cases": 216,
+  "levels": [
+    {
+      "cover_pairs": 30,
+      "radius": "0",
+      "strict_pairs": 90
+    },
+    {
+      "cover_pairs": 30,
+      "radius": "11811941138283746269/800000000000000000000000",
+      "strict_pairs": 90
+    },
+    {
+      "cover_pairs": 30,
+      "radius": "11811941138283746269/400000000000000000000000",
+      "strict_pairs": 89
+    }
+  ],
+  "negative_controls": 3,
+  "ree": {
+    "all_pair_comparisons_below_margin": 90,
+    "break_even_extra_overhead_in_equal_comparison_cost_units": 60,
+    "cover_comparisons": 30,
+    "matched_conventional_cover_comparisons": 30,
+    "physical_joules_measured": false
+  },
+  "schema": "calce-affine-ree/1",
+  "source_sha256": "230a25d88d8b55ecfaf43be5c260fd40a3867537931fd7039a84c3e32bac9c55"
+}

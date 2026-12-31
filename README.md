@@ -1,5 +1,7 @@
 # Energy
 
+**[31 December — calibration-covariant Recognition Energy Economy](audits/CALCE_AFFINE_REE.md).** The same 90 robust CALCE pair relations and 30 essential cover edges survive signed, stage-dependent invertible calibration. 216 exact heterogeneous-box reference controls; a matched conventional interval-order algorithm also retains 30 edges. Conditional cost bound, no measured joules. [Certificate](audits/CALCE_AFFINE_REE.json).
+
 <!-- latest-research-navigation:start -->
 **[30 December — adaptive CALCE order recognition](audits/CALCE_RECOGNITION_ORDER.md).** The six frozen cell summaries retain all 90 strict pair relations using 30 essential labeled cover comparisons at radii below the exact rank margin; exact box-boundary abstention, 192 independent finite reference cases. Comparison-count reduction, not fewer physical measurements or a new battery result. [Replay](audits/CALCE_RECOGNITION_ORDER.json).
 
