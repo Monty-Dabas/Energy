@@ -1,0 +1,18 @@
+name: CALCE Unified Recognition
+on: [push, pull_request]
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/Recognition-Kernel-Framework
+          ref: 63da044e4beacd300cf085b3da71170e7c022949
+          path: _ure_core
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: PYTHONPATH="$PWD/_ure_core" python -B scripts/calce_unified_replay.py --verify
+      - run: PYTHONPATH="$PWD/_ure_core" python -OB scripts/calce_unified_replay.py --verify

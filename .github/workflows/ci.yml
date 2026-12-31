@@ -10,9 +10,9 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install "numpy==2.4.4" pytest
       - run: python -m pytest tests -q
-      - name: regenerate certificate and diff against pinned
+      - name: verify frozen E01 and portable floating replay
         run: |
-          python campaigns/E01_CELL_CHART_AUDIT/run_e01.py
+          python scripts/replay_e01_portable.py
           git diff --exit-code results/E01_CERTIFICATE.json
       - name: verify all pinned certificates and canonical root
         run: |

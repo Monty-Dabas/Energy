@@ -1,0 +1,17 @@
+{
+  "additional_channels": 4,
+  "blind_control": true,
+  "catalogue_subsets": 512,
+  "cells": 6,
+  "full_coordinates": 6,
+  "matched_cost": "4",
+  "matched_reduced_coordinates": 5,
+  "matched_scalar_outputs": 120,
+  "matched_vectors": 24,
+  "physical_joules_measured": false,
+  "physical_sensors_validated": false,
+  "retained_coordinates": 5,
+  "schema": "calce-ure/1",
+  "source_sha256": "230a25d88d8b55ecfaf43be5c260fd40a3867537931fd7039a84c3e32bac9c55",
+  "ure_engine_sha256": "7e5d5c7fecafbcb8b0231f347a93dddb6216b78ec6f882cc5c54aece99b82319"
+}
