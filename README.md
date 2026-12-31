@@ -1,5 +1,7 @@
 # Energy
 
+**31 December — [URE v1.1 CALCE sparse execution](audits/CALCE_FAST_UNIFIED.md).** 24 short + 600 long exact vector outputs; local median 5.5x faster than v1.0, conventional signed reversal still faster. No measured joules.
+
 **31 December — [CALCE Unified Recognition v1.0](audits/CALCE_UNIFIED.md).** Pinned shared URE, six frozen cells, 120 exact scalar outputs, five retained coordinates and four added acquisition channels; matched conventional rank and cost tie. Portable strict E01 replay preserves frozen evidence. Local pilot is slower; no joule claim.
 
 **31 December — [Minimum sensor repair: CALCE record reconstruction](audits/CALCE_SENSOR_REPAIR.md).** Four additional independent stage coordinates are necessary and sufficient to recover all five adjacent differences given both endpoints; six frozen cells, 512 catalogue subsets and 729 synthetic rank controls. Matched conventional rank baseline ties. No new physical sensor or joule measurement.

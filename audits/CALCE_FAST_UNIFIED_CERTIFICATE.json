@@ -1,0 +1,10 @@
+{
+  "long_steps": 100,
+  "long_vector_outputs": 600,
+  "matched_reduced_rank": 5,
+  "memory_rank": 5,
+  "physical_joules_measured": false,
+  "schema": "calce-ure-v11/1",
+  "short_vector_outputs": 24,
+  "source_sha256": "230a25d88d8b55ecfaf43be5c260fd40a3867537931fd7039a84c3e32bac9c55"
+}
