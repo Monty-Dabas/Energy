@@ -1,5 +1,7 @@
 # Energy
 
+**31 December — [Recognition Spectral Engine: CALCE stage-residual pilot](audits/CALCE_SPECTRAL.md).** Frozen six-cell summaries, exact complex error bounds, 144 dense vs 112 budgeted index-query terms (matched sparse ties); four exact additive channels per cell. Stage indices, not physical Hz; no hardware energy saving claimed.
+
 **31 December — [Output-sensitive CALCE interval recognition](audits/CALCE_FAST_INTERVAL_ORDER.md).** Exact sorted-endpoint and suffix-minimum cover algorithm, O(n log n + K) comparison-model work for K essential edges, compared with the existing all-pairs reduction on frozen CALCE cells and 3,375 synthetic configurations. Optimized conventional interval orders use the same criterion; no measured energy saving.
 
 **[31 December — calibration-covariant Recognition Energy Economy](audits/CALCE_AFFINE_REE.md).** The same 90 robust CALCE pair relations and 30 essential cover edges survive signed, stage-dependent invertible calibration. 216 exact heterogeneous-box reference controls; a matched conventional interval-order algorithm also retains 30 edges. Conditional cost bound, no measured joules. [Certificate](audits/CALCE_AFFINE_REE.json).

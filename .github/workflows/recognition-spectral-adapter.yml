@@ -1,0 +1,29 @@
+name: Recognition spectral adapter
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/Recognition-Kernel-Framework
+          ref: 67414a6a5162605124283f27736e3a216c9c932e
+          path: rse-source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          export PYTHONPATH="$PWD/rse-source/applications"
+          python scripts/calce_spectral_replay.py --verify
+          python -O scripts/calce_spectral_replay.py --verify

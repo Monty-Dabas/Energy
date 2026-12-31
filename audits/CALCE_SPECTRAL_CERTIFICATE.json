@@ -1,0 +1,62 @@
+{
+  "cells": {
+    "CS2_33": {
+      "bank_rank": 4,
+      "budget_nonzero": 4,
+      "budget_terms": 16,
+      "direct_terms": 24,
+      "discard_bound": "106307470244553716421/2000000000000000000000000",
+      "exact_nonzero": 5
+    },
+    "CS2_34": {
+      "bank_rank": 4,
+      "budget_nonzero": 5,
+      "budget_terms": 20,
+      "direct_terms": 24,
+      "discard_bound": "0",
+      "exact_nonzero": 5
+    },
+    "CS2_35": {
+      "bank_rank": 4,
+      "budget_nonzero": 5,
+      "budget_terms": 20,
+      "direct_terms": 24,
+      "discard_bound": "0",
+      "exact_nonzero": 5
+    },
+    "CS2_36": {
+      "bank_rank": 4,
+      "budget_nonzero": 4,
+      "budget_terms": 16,
+      "direct_terms": 24,
+      "discard_bound": "758110240895095502937/10000000000000000000000000",
+      "exact_nonzero": 5
+    },
+    "CS2_37": {
+      "bank_rank": 4,
+      "budget_nonzero": 5,
+      "budget_terms": 20,
+      "direct_terms": 24,
+      "discard_bound": "0",
+      "exact_nonzero": 5
+    },
+    "CS2_38": {
+      "bank_rank": 4,
+      "budget_nonzero": 5,
+      "budget_terms": 20,
+      "direct_terms": 24,
+      "discard_bound": "0",
+      "exact_nonzero": 5
+    }
+  },
+  "limits": "Exact on serialized stage summaries only. No hard measurement bounds, Hz spectrum, battery fault classification or hardware energy result.",
+  "source_sha256": "230a25d88d8b55ecfaf43be5c260fd40a3867537931fd7039a84c3e32bac9c55",
+  "status": "PASS",
+  "total": {
+    "budget_nonzero": 28,
+    "budget_terms": 112,
+    "direct_terms": 144,
+    "exact_nonzero": 30,
+    "stage_values": 36
+  }
+}
