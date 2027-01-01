@@ -1,5 +1,7 @@
 # Energy
 
+**1 January — purpose-specific CALCE record queries.** Use the current shared recognition engine to choose the minimum declared archive observations for a selected difference and its reversal response. [Run the query](#shared-purpose-query). The older URE v1.0/v1.1 replays remain unchanged.
+
 **31 December — [URE v1.1 CALCE sparse execution](audits/CALCE_FAST_UNIFIED.md).** 24 short + 600 long exact vector outputs; local median 5.5x faster than v1.0, conventional signed reversal still faster. No measured joules.
 
 **31 December — [CALCE Unified Recognition v1.0](audits/CALCE_UNIFIED.md).** Pinned shared URE, six frozen cells, 120 exact scalar outputs, five retained coordinates and four added acquisition channels; matched conventional rank and cost tie. Portable strict E01 replay preserves frozen evidence. Local pilot is slower; no joule claim.
@@ -352,3 +354,28 @@ python -m pip install numpy pytest
 python -m pytest tests -q
 python campaigns/E01_CELL_CHART_AUDIT/run_e01.py
 ```
+
+
+## Shared purpose query
+
+Use an operator-selected trusted [canonical RKF checkout at 836b3e3](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/836b3e3b48605492ac3c52ea80b1e18ba8af4a9b):
+
+```sh
+python3.12 -B scripts/calce_purpose_query.py --rkf-checkout /path/to/rkf \
+  --cell CS2_33 --deltas 1 --steps 4
+```
+
+The existing frozen six-cell EXP-3 table is the only source; its bytes are
+checked. Both endpoint stage coordinates are available initially. The
+declared read catalogue is the existing four internal stage readings
+(unit cost each) and five adjacent differences (cost two each).
+The PDRC purpose network compiles the requested adjacent differences under
+the declared record reversal, chooses a minimum-cost additional set and
+uses only its selected archive-reading callbacks for the retained state.
+A request for difference 1 under reversal needs stages 2 and 5 (cost two);
+all five differences require cost four and retained rank five, as before.
+A disabled/insufficient catalogue refuses without fabricating a value.
+This is a query of already archived coordinates, not a real sensor acquisition,
+physical time reversal, new battery validation, measured energy saving or
+speedup. The existing conventional repair optimum is checked across all
+31 nonempty difference banks and all six cells on the unchanged archive.
