@@ -16,3 +16,14 @@ jobs:
           python-version: "3.12"
       - run: PYTHONPATH="$PWD/_ure_core:$PWD" python -B scripts/calce_fast_unified.py --verify
       - run: PYTHONPATH="$PWD/_ure_core:$PWD" python -OB scripts/calce_fast_unified.py --verify
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/Recognition-Kernel-Framework
+          ref: 836b3e3b48605492ac3c52ea80b1e18ba8af4a9b
+          path: pinned-rkf
+          persist-credentials: false
+      - env:
+          ENERGY_RKF_ROOT: ${{ github.workspace }}/pinned-rkf
+        run: |
+          python -B -m unittest discover -s scripts -p test_calce_purpose_query.py
+          python -OB -m unittest discover -s scripts -p test_calce_purpose_query.py
